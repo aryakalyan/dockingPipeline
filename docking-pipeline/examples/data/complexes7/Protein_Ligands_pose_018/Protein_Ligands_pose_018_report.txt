@@ -1,0 +1,15 @@
+Prediction of noncovalent interactions for PDB structure PROTEIN_LIGANDS_POSE_018_PROTEIN
+=========================================================================================
+Created on 2026/04/20 using PLIP v3.0.0
+
+If you are using PLIP in your work, please cite:
+Schake,P. Bolz,SN. et al. PLIP 2025: introducing protein–protein interactions to the protein–ligand interaction profiler. Nucl. Acids Res. (10 May 2025), gkaf361. doi: 10.1093/nar/gkaf361
+Analysis was done on model 1.
+
+INH:Z:1 (INH) - SMALLMOLECULE
+-----------------------------
+Interacting chain(s): 
+
+
+
+No interactions detected.

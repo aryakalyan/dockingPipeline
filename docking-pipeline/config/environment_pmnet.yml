@@ -1,0 +1,16 @@
+name: pmnet
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - numpy
+  - pandas
+  - seaborn
+  - matplotlib
+  - openbabel
+  - rdkit
+  - pip
+  - pip:
+    - plip
+    - prodigy-lig
